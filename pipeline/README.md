@@ -10,4 +10,5 @@ Per-video edit dir: `footageN/edit/` with `grade_filter.txt`, `voice_chain.txt`,
 5. `pipeline/rebuild_audio.py EDIT` (sample-exact voice track per segment video length)
 6. `pipeline/final_mix.py EDIT` (cards + voice chain + 25 ms latency comp + 2-pass loudnorm -14 LUFS, TP<=-1)
 7. `pipeline/check_sync.py EDIT final.mp4 --all` (expect ±0.001 s)
-8. Deliver: 2-pass x264 at ~(29 MB*8/dur − 200 kbps), AAC 192k, +faststart. Never commit videos.
+8. Cover: `pipeline/make_cover.py FRAME.png OUTDIR "TAG" "line|W" "line|G" ...` (frame from base.mp4; check 3:4 grid crop)
+9. Deliver: 2-pass x264 at ~(29 MB*8/dur − 200 kbps), AAC 192k, +faststart. Never commit videos.
