@@ -3,6 +3,9 @@ import sys, json, subprocess, numpy as np
 from pathlib import Path
 E=Path(sys.argv[1]).resolve(); final=E/(sys.argv[2] if len(sys.argv)>2 and not sys.argv[2].startswith("--") else "final.mp4")
 edl=json.loads((E/"edl.json").read_text()); src=edl["sources"]["VID"]; SR=8000
+if final.suffix.lower()!=".wav":   # seeking inside AAC/MP4 near the end is inaccurate: decode once to WAV
+    tmpw=E/"verify"/"_final_audio.wav"
+    subprocess.run(["ffmpeg","-v","error","-y","-i",str(final),"-vn","-ac","1","-ar","48000","-c:a","pcm_s16le",str(tmpw)],check=True); final=tmpw
 def aud(p,ss,t):
     raw=subprocess.run(["ffmpeg","-v","error","-ss",f"{ss:.3f}","-i",str(p),"-t",f"{t:.3f}","-ac","1","-ar",str(SR),"-f","s16le","-"],capture_output=True).stdout
     return np.frombuffer(raw,dtype=np.int16).astype(np.float32)
