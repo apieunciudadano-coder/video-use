@@ -7,6 +7,8 @@
   que se tocan en el video (p. ej. #Economía, #Política, #Libertad, #Familia, #Ciencia,
   #Filosofía, #Reflexión, #Educación), no hashtags literales del contenido específico
   (nombres propios, títulos de libros, lugares puntuales). Mantener #EconomíaDeBolsillo.
+- **Cantidad (regla desde 2026-11-20):** exactamente **5 hashtags** por descripción
+  (Instagram y TikTok admiten solo 5), incluyendo #EconomíaDeBolsillo.
 
 ## Video
 - Cortar silencios ≥0,3 s y muletillas largas; mantener pausas <0,3 s.
