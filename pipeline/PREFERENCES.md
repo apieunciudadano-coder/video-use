@@ -20,3 +20,10 @@
 ## Flujo
 - Presentar plan (duración, tropiezos, tabla de rótulos, revisión de datos) y esperar aprobación.
 - Luego: fotogramas (16, «Seg. N») + descripción; portada con el segundo y texto elegidos.
+
+## Videos musicales de los domingos (@sagadebolsillo) — regla desde 2026-12-20
+- Una vez a la semana, los **domingos**, Omar sube videos de **música** al canal **@sagadebolsillo**.
+- Para esos videos usará **otro prompt** (lo enviará cuando corresponda). Se editan manteniendo la identidad
+  visual (paleta dorada, tipografía Inter, estilo de rótulos y portadas), pero siguiendo ese prompt.
+- Todo lo demás (videos de Economía de Bolsillo) se mantiene **tal cual**: mismo brief, flujo y reglas.
+- Ante la duda sobre si un video es del canal musical, preguntar antes de aplicar el brief.
