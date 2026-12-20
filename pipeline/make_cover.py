@@ -23,7 +23,7 @@ y = y0
 for t, c in lines:
     x = (W - f.getlength(t)) / 2
     d.text((x + 3, y + 4), t, font=f, fill=(0, 0, 0, 160)); d.text((x, y), t, font=f, fill=GOLD if c == "G" else WHITE); y += step
-fb = ImageFont.truetype(SEMI, 36); b = "Economía de Bolsillo"
+fb = ImageFont.truetype(SEMI, 36); import os; b = os.environ.get("BRAND", "Economía de Bolsillo")
 d.text(((W - fb.getlength(b)) / 2, 1610 if three else 1530), b, font=fb, fill=(220, 220, 220, 255))
 img.convert("RGB").save(out + "portada.jpg", quality=93)
 img.convert("RGB").crop((0, 240, 1080, 1680)).resize((540, 720)).save(out + "portada_grid_preview.jpg", quality=90)
