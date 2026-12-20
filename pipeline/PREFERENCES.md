@@ -27,3 +27,13 @@
   visual (paleta dorada, tipografía Inter, estilo de rótulos y portadas), pero siguiendo ese prompt.
 - Todo lo demás (videos de Economía de Bolsillo) se mantiene **tal cual**: mismo brief, flujo y reglas.
 - Ante la duda sobre si un video es del canal musical, preguntar antes de aplicar el brief.
+
+### Brief de reviews musicales (domingos, @sagadebolsillo)
+- Inventario de la carpeta de Drive; identificar video principal, canción y artista; leer la letra.
+- Mismos cortes, hook (que despierte curiosidad, no solo el nombre), rótulos, filtro y voz que el brief normal.
+- Máximo DOS inserciones audiovisuales de 5–10 s, solo con propósito narrativo; priorizar el videoclip original;
+  si no hay escena adecuada, foto del artista o portada con zoom muy suave. No inventar material.
+- Durante las inserciones la voz de Omar sigue como audio principal, salvo un extracto musical que aporte valor.
+- No filtrar el color de videoclips/fotos; sin música de fondo permanente ni efectos; fades de 0,2–0,3 s.
+- No usar subtítulos de la letra en lugar de rótulos. Entrega 1080p H.264 + resumen (duración, extractos y minuto,
+  imágenes usadas, material no usado, problemas técnicos).
